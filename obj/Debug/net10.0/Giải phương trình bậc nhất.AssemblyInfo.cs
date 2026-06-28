@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Giải phương trình bậc nhất")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0c0444a50efdf1544d3fcadcd5919d1b4d9b7160")]
 [assembly: System.Reflection.AssemblyProductAttribute("Giải phương trình bậc nhất")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Giải phương trình bậc nhất")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

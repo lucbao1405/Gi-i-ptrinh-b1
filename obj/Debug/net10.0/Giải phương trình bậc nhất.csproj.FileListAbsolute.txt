@@ -1,0 +1,15 @@
+D:\IGD\Giải phương trình bậc nhất\bin\Debug\net10.0\Giải phương trình bậc nhất.exe
+D:\IGD\Giải phương trình bậc nhất\bin\Debug\net10.0\Giải phương trình bậc nhất.deps.json
+D:\IGD\Giải phương trình bậc nhất\bin\Debug\net10.0\Giải phương trình bậc nhất.runtimeconfig.json
+D:\IGD\Giải phương trình bậc nhất\bin\Debug\net10.0\Giải phương trình bậc nhất.dll
+D:\IGD\Giải phương trình bậc nhất\bin\Debug\net10.0\Giải phương trình bậc nhất.pdb
+D:\IGD\Giải phương trình bậc nhất\obj\Debug\net10.0\Giải phương trình bậc nhất.GeneratedMSBuildEditorConfig.editorconfig
+D:\IGD\Giải phương trình bậc nhất\obj\Debug\net10.0\Giải phương trình bậc nhất.AssemblyInfoInputs.cache
+D:\IGD\Giải phương trình bậc nhất\obj\Debug\net10.0\Giải phương trình bậc nhất.AssemblyInfo.cs
+D:\IGD\Giải phương trình bậc nhất\obj\Debug\net10.0\Giải phương trình bậc nhất.csproj.CoreCompileInputs.cache
+D:\IGD\Giải phương trình bậc nhất\obj\Debug\net10.0\Giải phương trình bậc nhất.sourcelink.json
+D:\IGD\Giải phương trình bậc nhất\obj\Debug\net10.0\Giải phương trình bậc nhất.dll
+D:\IGD\Giải phương trình bậc nhất\obj\Debug\net10.0\refint\Giải phương trình bậc nhất.dll
+D:\IGD\Giải phương trình bậc nhất\obj\Debug\net10.0\Giải phương trình bậc nhất.pdb
+D:\IGD\Giải phương trình bậc nhất\obj\Debug\net10.0\Giải phương trình bậc nhất.genruntimeconfig.cache
+D:\IGD\Giải phương trình bậc nhất\obj\Debug\net10.0\ref\Giải phương trình bậc nhất.dll
